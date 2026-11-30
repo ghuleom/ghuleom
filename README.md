@@ -78,10 +78,6 @@ class Om:
   <img src="https://streak-stats.demolab.com?user=ghuleom&theme=tokyonight&hide_border=true&background=1a1b27&ring=7AA2F7&fire=BB9AF7&currStreakLabel=7AA2F7" />
 </p>
 
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ghuleom&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=c0caf5&area=true&area_color=3b2a8f&hide_border=true&custom_title=Contribution%20activity" />
-</p>
-
 ---
 
 ### 🐍 Watch the snake eat my contributions
