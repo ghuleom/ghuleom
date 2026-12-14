@@ -1,25 +1,30 @@
-<!-- ═══════════════════════ HEADER ═══════════════════════ -->
+<!-- Om Ghule's GitHub profile. Theme matches the portfolio at https://om-ghule.vercel.app -->
+<a href="https://om-ghule.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghuleom/ghuleom/main/assets/banner-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ghuleom/ghuleom/main/assets/banner-light.svg" /><img alt="Om Ghule, backend developer. Open the portfolio." src="https://raw.githubusercontent.com/ghuleom/ghuleom/main/assets/banner-light.svg" width="100%" /></picture></a>
+
 <p align="center">
-  <a href="https://om-ghule.vercel.app"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:0a1a24,100:000000&height=170&text=OM%20GHULE&fontSize=56&fontColor=00E5FF&fontAlignY=42&desc=SOFTWARE%20ENGINEER&descSize=14&descAlignY=72&animation=fadeIn" alt="Om Ghule, software engineer. Opens the portfolio." /></a>
+  <a href="https://om-ghule.vercel.app"><img src="https://img.shields.io/badge/Portfolio-F2B84B?style=flat-square&logo=vercel&logoColor=0F1A33" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/om-ghule-aa9327208/"><img src="https://img.shields.io/badge/LinkedIn-7A1F2E?style=flat-square" alt="LinkedIn" /></a>
+  <a href="mailto:om.gghulework@gmail.com"><img src="https://img.shields.io/badge/om.gghulework%40gmail.com-7A1F2E?style=flat-square&logo=gmail&logoColor=white" alt="om.gghulework@gmail.com" /></a>
+  <img src="https://img.shields.io/badge/Pune%2C%20India-1D2F55?style=flat-square&logo=googlemaps&logoColor=white" alt="Pune, India" />
+  <img src="https://komarev.com/ghpvc/?username=ghuleom&style=flat-square&color=7A1F2E&label=Profile+views" alt="Profile views" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/ghuleom">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=%3E+Backend+%26+Full-Stack+Developer_;%3E+Building+AI-powered+applications_;%3E+REST+APIs+%C2%B7+Cloud+%C2%B7+Docker+%C2%B7+Kubernetes_;%3E+Open+to+SDE+Internships_" alt="Typing SVG" />
-  </a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=DM+Sans&weight=700&size=20&duration=2600&pause=900&color=F2B84B&center=true&vCenter=true&width=560&lines=Backend%20developer%3BREST%20APIs%20and%20AI-powered%20apps%3BJava%2C%20SQL%2C%20Docker%2C%20AWS%3BOpen%20to%20SDE%20internships" /><source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=DM+Sans&weight=700&size=20&duration=2600&pause=900&color=7A1F2E&center=true&vCenter=true&width=560&lines=Backend%20developer%3BREST%20APIs%20and%20AI-powered%20apps%3BJava%2C%20SQL%2C%20Docker%2C%20AWS%3BOpen%20to%20SDE%20internships" /><img alt="Backend developer. REST APIs and AI-powered apps. Open to SDE internships." src="https://readme-typing-svg.demolab.com?font=DM+Sans&weight=700&size=20&duration=2600&pause=900&color=7A1F2E&center=true&vCenter=true&width=560&lines=Backend%20developer%3BREST%20APIs%20and%20AI-powered%20apps%3BJava%2C%20SQL%2C%20Docker%2C%20AWS%3BOpen%20to%20SDE%20internships" /></picture>
 </p>
 
 <p align="center">
-  <a href="https://om-ghule.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=flat-square&logo=vercel&logoColor=00E5FF" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/om-ghule-aa9327208/"><img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=flat-square&logo=linkedin&logoColor=00E5FF" /></a>
-  <a href="mailto:om.gghulework@gmail.com"><img src="https://img.shields.io/badge/OM.GGHULEWORK@GMAIL.COM-0D1117?style=flat-square&logo=gmail&logoColor=00E5FF" /></a>
-  <img src="https://img.shields.io/badge/PUNE,%20INDIA-0D1117?style=flat-square&logo=googlemaps&logoColor=00E5FF" />
-  <img src="https://komarev.com/ghpvc/?username=ghuleom&style=flat-square&color=0D1117&labelColor=0D1117&label=%E2%97%89%20VIEWS" alt="profile views" />
+  <a href="#about-me"><b>About</b></a> &nbsp;•&nbsp;
+  <a href="#tech-stack"><b>Stack</b></a> &nbsp;•&nbsp;
+  <a href="#projects"><b>Projects</b></a> &nbsp;•&nbsp;
+  <a href="#portfolio-preview"><b>Portfolio</b></a> &nbsp;•&nbsp;
+  <a href="#recent-activity"><b>Activity</b></a> &nbsp;•&nbsp;
+  <a href="#github-stats"><b>Stats</b></a>
 </p>
 
-<br/>
+## About me
 
-## <samp>01 // ABOUT</samp>
+I'm a Computer Science Engineering student at Symbiosis Institute of Technology, Pune (2023 to 2027). I build backend services, REST APIs and AI-powered applications, and I'm looking for an SDE internship.
 
 ```java
 public class OmGhule {
@@ -37,86 +42,115 @@ public class OmGhule {
 }
 ```
 
-<br/>
+## Tech stack
 
-## <samp>02 // STACK</samp>
-
-<table align="center">
-  <tr>
-    <td align="right"><samp>languages</samp></td>
-    <td><img src="https://skillicons.dev/icons?i=java,python,cpp,c,html&theme=dark&perline=10" height="36" /></td>
-  </tr>
-  <tr>
-    <td align="right"><samp>databases</samp></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" height="36" />
-      <img src="https://img.shields.io/badge/SNOWFLAKE-0D1117?style=flat-square&logo=snowflake&logoColor=00E5FF" />
-    </td>
-  </tr>
-  <tr>
-    <td align="right"><samp>cloud_&_devops</samp></td>
-    <td><img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,git,github,vscode&theme=dark" height="36" /></td>
-  </tr>
-  <tr>
-    <td align="right"><samp>workflow_&_ai</samp></td>
-    <td>
-      <img src="https://img.shields.io/badge/REST%20APIs-0D1117?style=flat-square&logo=fastapi&logoColor=00E5FF" />
-      <img src="https://img.shields.io/badge/AGILE-0D1117?style=flat-square&logo=scrumalliance&logoColor=00E5FF" />
-      <img src="https://img.shields.io/badge/JIRA-0D1117?style=flat-square&logo=jira&logoColor=00E5FF" />
-      <img src="https://img.shields.io/badge/GENERATIVE%20AI-0D1117?style=flat-square&logo=openai&logoColor=00E5FF" />
-      <img src="https://img.shields.io/badge/GITHUB%20COPILOT-0D1117?style=flat-square&logo=githubcopilot&logoColor=00E5FF" />
-      <img src="https://img.shields.io/badge/CLAUDE%20CODE-0D1117?style=flat-square&logo=claude&logoColor=00E5FF" />
-      <img src="https://img.shields.io/badge/PROMPT%20ENGINEERING-0D1117?style=flat-square&logo=googlegemini&logoColor=00E5FF" />
-    </td>
-  </tr>
+<table>
+  <tr><td align="right"><b>Languages</b></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,python,cpp,c,html&theme=dark&perline=10" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,python,cpp,c,html&theme=light&perline=10" /><img alt="java, python, cpp, c, html" src="https://skillicons.dev/icons?i=java,python,cpp,c,html&theme=light&perline=10" height="40" /></picture></td></tr>
+  <tr><td align="right"><b>Databases</b></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark&perline=10" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql,mongodb&theme=light&perline=10" /><img alt="mysql, mongodb" src="https://skillicons.dev/icons?i=mysql,mongodb&theme=light&perline=10" height="40" /></picture> &nbsp;<img src="https://img.shields.io/badge/Snowflake-1D2F55?style=flat-square&logo=snowflake&logoColor=white" alt="Snowflake" /></td></tr>
+  <tr><td align="right"><b>Cloud and DevOps</b></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,git,github,vscode&theme=dark&perline=10" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,git,github,vscode&theme=light&perline=10" /><img alt="aws, docker, kubernetes, jenkins, git, github, vscode" src="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,git,github,vscode&theme=light&perline=10" height="40" /></picture></td></tr>
+  <tr><td align="right"><b>Workflow and AI</b></td><td>
+    <img src="https://img.shields.io/badge/REST%20APIs-7A1F2E?style=flat-square&logo=fastapi&logoColor=white" alt="REST APIs" /> <img src="https://img.shields.io/badge/Agile-7A1F2E?style=flat-square&logo=scrumalliance&logoColor=white" alt="Agile" /> <img src="https://img.shields.io/badge/Jira-7A1F2E?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
+    <img src="https://img.shields.io/badge/Generative%20AI-7A1F2E?style=flat-square&logo=openai&logoColor=white" alt="Generative AI" /> <img src="https://img.shields.io/badge/GitHub%20Copilot-7A1F2E?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" /> <img src="https://img.shields.io/badge/Claude%20Code-7A1F2E?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" /> <img src="https://img.shields.io/badge/Prompt%20engineering-7A1F2E?style=flat-square&logo=googlegemini&logoColor=white" alt="Prompt engineering" />
+  </td></tr>
 </table>
 
+## Projects
+
+Click a project to open it.
+
+<details open>
+<summary><b>Mediflow</b> &nbsp;<sub>Healthcare inventory intelligence. Industry-mentored project, with Dr. Reddy's as industry mentor.</sub></summary>
 <br/>
+<table><tr>
+<td width="430" valign="top"><a href="https://github.com/ghuleom/Mediflow"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=Mediflow&hide_border=true&bg_color=0F1A33&title_color=F2B84B&text_color=C6D2EA&icon_color=F2B84B" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=Mediflow&hide_border=true&bg_color=EAF6FF&title_color=7A1F2E&text_color=3D4A5A&icon_color=7A1F2E" /><img alt="Mediflow repository card" src="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=Mediflow&hide_border=true&bg_color=EAF6FF&title_color=7A1F2E&text_color=3D4A5A&icon_color=7A1F2E" width="420" /></picture></a></td>
+<td valign="top">
+A healthcare inventory platform for tracking stock, planning around expiry dates, monitoring compliance and managing suppliers.<br/><br/>
+<b>My part:</b> Built the KPI dashboards and visualizations, and worked on the backend, authentication, reporting and workflow management.<br/>
 
-## <samp>03 // PROJECTS</samp>
-
-<p align="center">
-  <a href="https://github.com/ghuleom/Mediflow"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=Mediflow&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=8B949E&icon_color=00E5FF" /></a>
-  <a href="https://github.com/ghuleom/vitaaura"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=vitaaura&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=8B949E&icon_color=00E5FF" /></a>
-  <a href="https://github.com/ghuleom/signalcv-resume-analyzer"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=signalcv-resume-analyzer&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=8B949E&icon_color=00E5FF" /></a>
-  <a href="https://github.com/ghuleom/power-fault-localization"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=power-fault-localization&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=8B949E&icon_color=00E5FF" /></a>
-  <a href="https://github.com/ghuleom/pbl-devops"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=pbl-devops&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=8B949E&icon_color=00E5FF" /></a>
-</p>
-
-| <samp>project</samp> | <samp>what it does</samp> | <samp>highlights</samp> |
-|---|---|---|
-| **[MediFlow – Healthcare Inventory Intelligence](https://github.com/ghuleom/Mediflow)** <br/><sub>Industry-mentored project</sub> | Healthcare inventory platform with inventory tracking, expiry planning, compliance monitoring and supplier management. | `KPI dashboards` `Auth` `Reporting` `Workflow mgmt` |
-| **[VitaAura – AI-Powered Wellness Platform](https://github.com/ghuleom/vitaaura)** | AI-powered wellness platform focused on personalized assistance and workflow automation. | `AI features` `Dashboards` `Auth` `Integration` `Data mgmt` |
-| **[AI Resume Analyzer (SignalCV)](https://github.com/ghuleom/signalcv-resume-analyzer)** | Analyzes resumes against job descriptions using LLMs and gives structured, personalized feedback. | `PDF parsing` `Keyword extraction` `ATS scoring` `REST APIs` |
-| **[Power Fault Localization](https://github.com/ghuleom/power-fault-localization)** · [live ↗](https://power-fault-localization-1.onrender.com) | Simulates grid outages, localizes faults from pole telemetry and manages repair tickets on a map dashboard. | `REST APIs` `Docker` `Map dashboard` |
-| **[Fix My City — DevOps](https://github.com/ghuleom/pbl-devops)** | End-to-end DevOps pipeline for a civic-issue app. | `CI/CD` `Ansible` `Docker` `Kubernetes` `Monitoring` |
-
+<b>Built with:</b><br/><img src="https://img.shields.io/badge/Backend-1D2F55?style=flat-square" alt="Backend" /> <img src="https://img.shields.io/badge/Auth-1D2F55?style=flat-square" alt="Auth" /> <img src="https://img.shields.io/badge/REST%20APIs-1D2F55?style=flat-square" alt="REST APIs" /> <img src="https://img.shields.io/badge/Workflows-1D2F55?style=flat-square" alt="Workflows" /> <img src="https://img.shields.io/badge/Dashboards-1D2F55?style=flat-square" alt="Dashboards" /><br/><br/>
+<a href="https://github.com/ghuleom/Mediflow"><b>View code</b></a>
+</td>
+</tr></table>
+</details>
+<details>
+<summary><b>SignalCV</b> &nbsp;<sub>AI resume analyzer. AI application.</sub></summary>
 <br/>
+<table><tr>
+<td width="430" valign="top"><a href="https://github.com/ghuleom/signalcv-resume-analyzer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=signalcv-resume-analyzer&hide_border=true&bg_color=0F1A33&title_color=F2B84B&text_color=C6D2EA&icon_color=F2B84B" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=signalcv-resume-analyzer&hide_border=true&bg_color=EAF6FF&title_color=7A1F2E&text_color=3D4A5A&icon_color=7A1F2E" /><img alt="signalcv-resume-analyzer repository card" src="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=signalcv-resume-analyzer&hide_border=true&bg_color=EAF6FF&title_color=7A1F2E&text_color=3D4A5A&icon_color=7A1F2E" width="420" /></picture></a></td>
+<td valign="top">
+Analyzes a resume against a job description: parses the PDF, extracts keywords, computes an ATS score and returns structured suggestions.<br/><br/>
+<b>My part:</b> Implemented PDF parsing, keyword extraction, ATS scoring and improvement suggestions, and built the REST APIs that return the feedback.<br/>
 
-## <samp>04 // TELEMETRY</samp>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ghuleom&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=C9D1D9&icon_color=00E5FF&ring_color=00E5FF&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghuleom&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=C9D1D9" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ghuleom&hide_border=true&background=0D1117&stroke=30363D&ring=00E5FF&fire=00E5FF&currStreakNum=FFFFFF&currStreakLabel=00E5FF&sideNums=FFFFFF&sideLabels=8B949E&dates=8B949E" />
-</p>
-
+<b>Built with:</b><br/><img src="https://img.shields.io/badge/Local%20LLM%20%28Ollama%29-1D2F55?style=flat-square" alt="Local LLM (Ollama)" /> <img src="https://img.shields.io/badge/REST%20APIs-1D2F55?style=flat-square" alt="REST APIs" /> <img src="https://img.shields.io/badge/PDF%20parsing-1D2F55?style=flat-square" alt="PDF parsing" /> <img src="https://img.shields.io/badge/ATS%20scoring-1D2F55?style=flat-square" alt="ATS scoring" /><br/><br/>
+<a href="https://github.com/ghuleom/signalcv-resume-analyzer"><b>View code</b></a>
+</td>
+</tr></table>
+</details>
+<details>
+<summary><b>VitaAura</b> &nbsp;<sub>AI-powered wellness platform. Team project.</sub></summary>
 <br/>
+<table><tr>
+<td width="430" valign="top"><a href="https://github.com/ghuleom/vitaaura"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=vitaaura&hide_border=true&bg_color=0F1A33&title_color=F2B84B&text_color=C6D2EA&icon_color=F2B84B" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=vitaaura&hide_border=true&bg_color=EAF6FF&title_color=7A1F2E&text_color=3D4A5A&icon_color=7A1F2E" /><img alt="vitaaura repository card" src="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=vitaaura&hide_border=true&bg_color=EAF6FF&title_color=7A1F2E&text_color=3D4A5A&icon_color=7A1F2E" width="420" /></picture></a></td>
+<td valign="top">
+A wellness platform focused on personalized assistance and workflow automation, with dashboard-based insights.<br/><br/>
+<b>My part:</b> Worked on the API- and dashboard-based features that turn wellness data into insights.<br/>
 
-## <samp>05 // CONTRIBUTIONS</samp>
+<b>Built with:</b><br/><img src="https://img.shields.io/badge/APIs-1D2F55?style=flat-square" alt="APIs" /> <img src="https://img.shields.io/badge/Dashboards-1D2F55?style=flat-square" alt="Dashboards" /> <img src="https://img.shields.io/badge/Insights-1D2F55?style=flat-square" alt="Insights" /><br/><br/>
+<a href="https://github.com/ghuleom/vitaaura"><b>View code</b></a>
+</td>
+</tr></table>
+</details>
+<details>
+<summary><b>Power Fault Localization</b> &nbsp;<sub>Grid outage simulation and repair tracking. Web app.</sub></summary>
+<br/>
+<table><tr>
+<td width="430" valign="top"><a href="https://github.com/ghuleom/power-fault-localization"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=power-fault-localization&hide_border=true&bg_color=0F1A33&title_color=F2B84B&text_color=C6D2EA&icon_color=F2B84B" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=power-fault-localization&hide_border=true&bg_color=EAF6FF&title_color=7A1F2E&text_color=3D4A5A&icon_color=7A1F2E" /><img alt="power-fault-localization repository card" src="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=power-fault-localization&hide_border=true&bg_color=EAF6FF&title_color=7A1F2E&text_color=3D4A5A&icon_color=7A1F2E" width="420" /></picture></a></td>
+<td valign="top">
+Simulates grid outages, localizes faults from pole telemetry and manages repair tickets on a map dashboard.<br/><br/>
+<b>Built with:</b><br/><img src="https://img.shields.io/badge/REST%20APIs-1D2F55?style=flat-square" alt="REST APIs" /> <img src="https://img.shields.io/badge/Docker-1D2F55?style=flat-square" alt="Docker" /> <img src="https://img.shields.io/badge/Map%20dashboard-1D2F55?style=flat-square" alt="Map dashboard" /><br/><br/>
+<a href="https://github.com/ghuleom/power-fault-localization"><b>View code</b></a> &nbsp; <a href="https://power-fault-localization-1.onrender.com"><b>Live demo</b></a>
+</td>
+</tr></table>
+</details>
+<details>
+<summary><b>Fix My City, DevOps</b> &nbsp;<sub>End-to-end DevOps pipeline. DevOps project.</sub></summary>
+<br/>
+<table><tr>
+<td width="430" valign="top"><a href="https://github.com/ghuleom/pbl-devops"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=pbl-devops&hide_border=true&bg_color=0F1A33&title_color=F2B84B&text_color=C6D2EA&icon_color=F2B84B" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=pbl-devops&hide_border=true&bg_color=EAF6FF&title_color=7A1F2E&text_color=3D4A5A&icon_color=7A1F2E" /><img alt="pbl-devops repository card" src="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=pbl-devops&hide_border=true&bg_color=EAF6FF&title_color=7A1F2E&text_color=3D4A5A&icon_color=7A1F2E" width="420" /></picture></a></td>
+<td valign="top">
+An end-to-end DevOps pipeline for a civic-issue reporting app.<br/><br/>
+<b>Built with:</b><br/><img src="https://img.shields.io/badge/CI/CD-1D2F55?style=flat-square" alt="CI/CD" /> <img src="https://img.shields.io/badge/Ansible-1D2F55?style=flat-square" alt="Ansible" /> <img src="https://img.shields.io/badge/Docker-1D2F55?style=flat-square" alt="Docker" /> <img src="https://img.shields.io/badge/Kubernetes-1D2F55?style=flat-square" alt="Kubernetes" /> <img src="https://img.shields.io/badge/Monitoring-1D2F55?style=flat-square" alt="Monitoring" /><br/><br/>
+<a href="https://github.com/ghuleom/pbl-devops"><b>View code</b></a>
+</td>
+</tr></table>
+</details>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghuleom/ghuleom/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ghuleom/ghuleom/output/github-contribution-grid-snake.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/ghuleom/ghuleom/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
+## Portfolio preview
+
+<a href="https://om-ghule.vercel.app"><img src="https://raw.githubusercontent.com/ghuleom/ghuleom/main/assets/portfolio.gif" alt="Scrolling through Om's portfolio: he falls from his desk chair through the sky past his projects and lands on a cloud." width="560" /></a>
+
+An illustrated, scroll-driven portfolio: drag the yo-yo, click the character, pop clouds and play bug run. **[Open om-ghule.vercel.app](https://om-ghule.vercel.app)**
+
+## Recent activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+<sub>Updated automatically every few hours by a GitHub Action.</sub>
+
+## GitHub stats
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ghuleom&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0F1A33&title_color=F2B84B&text_color=C6D2EA&icon_color=F2B84B&ring_color=F2B84B&rank_icon=github" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ghuleom&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=EAF6FF&title_color=7A1F2E&text_color=3D4A5A&icon_color=7A1F2E&ring_color=7A1F2E&rank_icon=github" /><img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ghuleom&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=EAF6FF&title_color=7A1F2E&text_color=3D4A5A&icon_color=7A1F2E&ring_color=7A1F2E&rank_icon=github" height="165" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ghuleom&layout=compact&langs_count=8&hide_border=true&bg_color=0F1A33&title_color=F2B84B&text_color=C6D2EA" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ghuleom&layout=compact&langs_count=8&hide_border=true&bg_color=EAF6FF&title_color=7A1F2E&text_color=3D4A5A" /><img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghuleom&layout=compact&langs_count=8&hide_border=true&bg_color=EAF6FF&title_color=7A1F2E&text_color=3D4A5A" height="165" /></picture>
 </p>
 
-<!-- ═══════════════════════ FOOTER ═══════════════════════ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:0a1a24,100:000000&height=60&text=%2F%2F%20end%20of%20transmission&fontSize=14&fontColor=00E5FF&fontAlignY=55" alt="footer" />
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ghuleom&hide_border=true&background=0F1A33&stroke=30406A&ring=F2B84B&fire=F2B84B&currStreakNum=FFFFFF&currStreakLabel=F2B84B&sideNums=FFFFFF&sideLabels=C6D2EA&dates=C6D2EA" /><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ghuleom&hide_border=true&background=EAF6FF&stroke=B9DDFB&ring=7A1F2E&fire=7A1F2E&currStreakNum=14202E&currStreakLabel=7A1F2E&sideNums=14202E&sideLabels=3D4A5A&dates=3D4A5A" /><img alt="Contribution streak" src="https://streak-stats.demolab.com?user=ghuleom&hide_border=true&background=EAF6FF&stroke=B9DDFB&ring=7A1F2E&fire=7A1F2E&currStreakNum=14202E&currStreakLabel=7A1F2E&sideNums=14202E&sideLabels=3D4A5A&dates=3D4A5A" /></picture>
 </p>
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghuleom/ghuleom/output/github-contribution-grid-snake-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ghuleom/ghuleom/output/github-contribution-grid-snake.svg" /><img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/ghuleom/ghuleom/output/github-contribution-grid-snake.svg" /></picture>
+</p>
+
+<a href="https://om-ghule.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghuleom/ghuleom/main/assets/footer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ghuleom/ghuleom/main/assets/footer-light.svg" /><img alt="Thanks for dropping by. Say hi at om.gghulework@gmail.com." src="https://raw.githubusercontent.com/ghuleom/ghuleom/main/assets/footer-light.svg" width="100%" /></picture></a>
