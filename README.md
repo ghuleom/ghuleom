@@ -18,7 +18,7 @@
   <a href="#tech-stack"><b>Stack</b></a> &nbsp;•&nbsp;
   <a href="#projects"><b>Projects</b></a> &nbsp;•&nbsp;
   <a href="#portfolio-preview"><b>Portfolio</b></a> &nbsp;•&nbsp;
-  <a href="#recent-activity"><b>Activity</b></a> &nbsp;•&nbsp;
+  <a href="#recently-worked-on"><b>Recent work</b></a> &nbsp;•&nbsp;
   <a href="#github-stats"><b>Stats</b></a>
 </p>
 
@@ -82,7 +82,7 @@ Analyzes a resume against a job description: parses the PDF, extracts keywords, 
 <b>My part:</b> Implemented PDF parsing, keyword extraction, ATS scoring and improvement suggestions, and built the REST APIs that return the feedback.<br/>
 
 <b>Built with:</b><br/><img src="https://img.shields.io/badge/Local%20LLM%20%28Ollama%29-1D2F55?style=flat-square" alt="Local LLM (Ollama)" /> <img src="https://img.shields.io/badge/REST%20APIs-1D2F55?style=flat-square" alt="REST APIs" /> <img src="https://img.shields.io/badge/PDF%20parsing-1D2F55?style=flat-square" alt="PDF parsing" /> <img src="https://img.shields.io/badge/ATS%20scoring-1D2F55?style=flat-square" alt="ATS scoring" /><br/><br/>
-<a href="https://github.com/ghuleom/signalcv-resume-analyzer"><b>View code</b></a>
+<a href="https://github.com/ghuleom/signalcv-resume-analyzer"><b>View code</b></a> &nbsp; <a href="https://signalcv-resume-analyzer.vercel.app"><b>Live demo</b></a>
 </td>
 </tr></table>
 </details>
@@ -96,7 +96,7 @@ A wellness platform focused on personalized assistance and workflow automation, 
 <b>My part:</b> Worked on the API- and dashboard-based features that turn wellness data into insights.<br/>
 
 <b>Built with:</b><br/><img src="https://img.shields.io/badge/APIs-1D2F55?style=flat-square" alt="APIs" /> <img src="https://img.shields.io/badge/Dashboards-1D2F55?style=flat-square" alt="Dashboards" /> <img src="https://img.shields.io/badge/Insights-1D2F55?style=flat-square" alt="Insights" /><br/><br/>
-<a href="https://github.com/ghuleom/vitaaura"><b>View code</b></a>
+<a href="https://github.com/ghuleom/vitaaura"><b>View code</b></a> &nbsp; <a href="https://vitaaura.vercel.app"><b>Live demo</b></a>
 </td>
 </tr></table>
 </details>
@@ -131,12 +131,19 @@ An end-to-end DevOps pipeline for a civic-issue reporting app.<br/><br/>
 
 An illustrated, scroll-driven portfolio: drag the yo-yo, click the character, pop clouds and play bug run. **[Open om-ghule.vercel.app](https://om-ghule.vercel.app)**
 
-## Recent activity
+## Recently worked on
 
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
+<!--START_SECTION:recent-->
+| Repository | Language | Last push |
+|---|---|---|
+| [ghuleom.github.io](https://github.com/ghuleom/ghuleom.github.io) · [live](https://om-ghule.vercel.app) | CSS | 1 hour ago |
+| [signalcv-resume-analyzer](https://github.com/ghuleom/signalcv-resume-analyzer) · [live](https://signalcv-resume-analyzer.vercel.app) | Python | 14 days ago |
+| [DevOps-CA2_2023_27](https://github.com/ghuleom/DevOps-CA2_2023_27) | – | 2 months ago |
+| [pbl-devops](https://github.com/ghuleom/pbl-devops) | JavaScript | 2 months ago |
+| [Devops-Lab-L1_2023-27](https://github.com/ghuleom/Devops-Lab-L1_2023-27) | HTML | 3 months ago |
+<!--END_SECTION:recent-->
 
-<sub>Updated automatically every few hours by a GitHub Action.</sub>
+<sub>Refreshed automatically every 6 hours by a GitHub Action.</sub>
 
 ## GitHub stats
 
