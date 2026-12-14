@@ -1,6 +1,6 @@
 <!-- ═══════════════════════ HEADER ═══════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:0a1a24,100:000000&height=170&text=OM%20GHULE&fontSize=56&fontColor=00E5FF&fontAlignY=42&desc=SOFTWARE%20ENGINEER&descSize=14&descAlignY=72&animation=fadeIn" alt="header" />
+  <a href="https://om-ghule.vercel.app"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:0a1a24,100:000000&height=170&text=OM%20GHULE&fontSize=56&fontColor=00E5FF&fontAlignY=42&desc=SOFTWARE%20ENGINEER&descSize=14&descAlignY=72&animation=fadeIn" alt="Om Ghule, software engineer. Opens the portfolio." /></a>
 </p>
 
 <p align="center">
@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://om-ghule.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=flat-square&logo=vercel&logoColor=00E5FF" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/om-ghule-aa9327208/"><img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=flat-square&logo=linkedin&logoColor=00E5FF" /></a>
   <a href="mailto:om.gghulework@gmail.com"><img src="https://img.shields.io/badge/OM.GGHULEWORK@GMAIL.COM-0D1117?style=flat-square&logo=gmail&logoColor=00E5FF" /></a>
   <img src="https://img.shields.io/badge/PUNE,%20INDIA-0D1117?style=flat-square&logo=googlemaps&logoColor=00E5FF" />
@@ -28,6 +29,7 @@ public class OmGhule {
     String[] core     = {"DSA", "OOP", "DBMS", "Operating Systems", "Computer Networks"};
     String[] interests = {"Scalable Systems", "Software Design", "DevOps & CI/CD", "AI-Assisted Engineering"};
     String lookingFor = "SDE Internship opportunities";
+    String portfolio  = "https://om-ghule.vercel.app";
 
     public void sayHi() {
         System.out.println("Thanks for dropping by! Let's build something useful together.");
