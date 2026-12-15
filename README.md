@@ -139,8 +139,8 @@ An illustrated, scroll-driven portfolio: drag the yo-yo, click the character, po
 <!--START_SECTION:recent-->
 | Repository | Language | Last push |
 |---|---|---|
-| [ghuleom.github.io](https://github.com/ghuleom/ghuleom.github.io) · [live](https://om-ghule.vercel.app) | CSS | 1 hour ago |
-| [signalcv-resume-analyzer](https://github.com/ghuleom/signalcv-resume-analyzer) · [live](https://signalcv-resume-analyzer.vercel.app) | Python | 14 days ago |
+| [ghuleom.github.io](https://github.com/ghuleom/ghuleom.github.io) · [live](https://om-ghule.vercel.app) | JavaScript | 19 hours ago |
+| [signalcv-resume-analyzer](https://github.com/ghuleom/signalcv-resume-analyzer) · [live](https://signalcv-resume-analyzer.vercel.app) | Python | 15 days ago |
 | [DevOps-CA2_2023_27](https://github.com/ghuleom/DevOps-CA2_2023_27) | – | 2 months ago |
 | [pbl-devops](https://github.com/ghuleom/pbl-devops) | JavaScript | 2 months ago |
 | [Devops-Lab-L1_2023-27](https://github.com/ghuleom/Devops-Lab-L1_2023-27) | HTML | 3 months ago |
