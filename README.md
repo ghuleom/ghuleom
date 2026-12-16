@@ -62,16 +62,17 @@ public class OmGhule {
 Click a project to open it.
 
 <details open>
-<summary><b>Mediflow</b> &nbsp;<sub>Healthcare inventory intelligence. Industry-mentored project, with Dr. Reddy's as industry mentor.</sub></summary>
+<summary><b>MediFlow Trace</b> &nbsp;<sub>Pharma track and trace with real-time fraud detection. Industry-mentored project, with Dr. Reddy's as industry mentor.</sub></summary>
 <br/>
 <table><tr>
-<td width="430" valign="top"><a href="https://github.com/ghuleom/Mediflow"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=Mediflow&hide_border=true&bg_color=0F1A33&title_color=F2B84B&text_color=C6D2EA&icon_color=F2B84B" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=Mediflow&hide_border=true&bg_color=EAF6FF&title_color=7A1F2E&text_color=3D4A5A&icon_color=7A1F2E" /><img alt="Mediflow repository card" src="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=Mediflow&hide_border=true&bg_color=EAF6FF&title_color=7A1F2E&text_color=3D4A5A&icon_color=7A1F2E" width="420" /></picture></a></td>
+<td width="430" valign="top"><a href="https://github.com/ghuleom/mediflow-trace"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=mediflow-trace&hide_border=true&bg_color=0F1A33&title_color=F2B84B&text_color=C6D2EA&icon_color=F2B84B" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=mediflow-trace&hide_border=true&bg_color=EAF6FF&title_color=7A1F2E&text_color=3D4A5A&icon_color=7A1F2E" /><img alt="MediFlow Trace repository card" src="https://github-readme-stats.vercel.app/api/pin/?username=ghuleom&repo=mediflow-trace&hide_border=true&bg_color=EAF6FF&title_color=7A1F2E&text_color=3D4A5A&icon_color=7A1F2E" width="420" /></picture></a></td>
 <td valign="top">
-A healthcare inventory platform for tracking stock, planning around expiry dates, monitoring compliance and managing suppliers.<br/><br/>
-<b>My part:</b> Built the KPI dashboards and visualizations, and worked on the backend, authentication, reporting and workflow management.<br/>
+Follows every serialized medicine pack from plant to C&amp;F agent, distributor, pharmacy and patient. An append-only event log records each movement, and a rules engine flags counterfeit serials, cloned packs, diversion, reused packaging, and recalled or expired stock as it happens.<br/><br/>
+<b>Results:</b> about 375 events/sec and 5,500 pack updates/sec, p95 latency 5.8 ms, 200 of 200 planted frauds caught with zero false alerts, 38 automated tests.<br/><br/>
+<b>My part:</b> Designed and built the track-and-trace engine (event log, idempotent ingestion, fraud rules, recalls), moved the backend to PostgreSQL, hardened security, and built the live supply-chain network view. On the original team project I built the KPI dashboards and worked on the backend, authentication and workflows.<br/>
 
-<b>Built with:</b><br/><img src="https://img.shields.io/badge/Backend-1D2F55?style=flat-square" alt="Backend" /> <img src="https://img.shields.io/badge/Auth-1D2F55?style=flat-square" alt="Auth" /> <img src="https://img.shields.io/badge/REST%20APIs-1D2F55?style=flat-square" alt="REST APIs" /> <img src="https://img.shields.io/badge/Workflows-1D2F55?style=flat-square" alt="Workflows" /> <img src="https://img.shields.io/badge/Dashboards-1D2F55?style=flat-square" alt="Dashboards" /><br/><br/>
-<a href="https://github.com/ghuleom/Mediflow"><b>View code</b></a>
+<b>Built with:</b><br/><img src="https://img.shields.io/badge/Node.js-1D2F55?style=flat-square" alt="Node.js" /> <img src="https://img.shields.io/badge/Express-1D2F55?style=flat-square" alt="Express" /> <img src="https://img.shields.io/badge/PostgreSQL-1D2F55?style=flat-square" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/React-1D2F55?style=flat-square" alt="React" /> <img src="https://img.shields.io/badge/Event%20log-1D2F55?style=flat-square" alt="Event log" /> <img src="https://img.shields.io/badge/REST%20APIs-1D2F55?style=flat-square" alt="REST APIs" /> <img src="https://img.shields.io/badge/Vercel-1D2F55?style=flat-square" alt="Vercel" /><br/><br/>
+<a href="https://mediflow-trace.vercel.app"><b>Live demo</b></a> &nbsp;&middot;&nbsp; <a href="https://github.com/ghuleom/mediflow-trace"><b>View code</b></a>
 </td>
 </tr></table>
 </details>
