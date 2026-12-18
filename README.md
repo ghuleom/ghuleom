@@ -142,7 +142,7 @@ An illustrated, scroll-driven portfolio: drag the yo-yo, click the character, po
 |---|---|---|
 | [mediflow-trace](https://github.com/ghuleom/mediflow-trace) · [live](https://mediflow-trace.vercel.app) | JavaScript | 2 days ago |
 | [ghuleom.github.io](https://github.com/ghuleom/ghuleom.github.io) · [live](https://om-ghule.vercel.app) | JavaScript | 2 days ago |
-| [signalcv-resume-analyzer](https://github.com/ghuleom/signalcv-resume-analyzer) · [live](https://signalcv-resume-analyzer.vercel.app) | Python | 17 days ago |
+| [signalcv-resume-analyzer](https://github.com/ghuleom/signalcv-resume-analyzer) · [live](https://signalcv-resume-analyzer.vercel.app) | Python | 18 days ago |
 | [DevOps-CA2_2023_27](https://github.com/ghuleom/DevOps-CA2_2023_27) | – | 2 months ago |
 | [pbl-devops](https://github.com/ghuleom/pbl-devops) | JavaScript | 2 months ago |
 <!--END_SECTION:recent-->
